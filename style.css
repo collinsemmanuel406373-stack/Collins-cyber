@@ -7,6 +7,11 @@
   box-sizing: border-box;
 }
 
+/* White: #FFFFFF
+Warm White: #FAFAFA
+Sky Blue: #60A5FA
+Royal Blue: #3B82F6
+Navy Blue: #1E3A8A */
 /* ─── BASE ──────────────────────────────────────────────── */
 body {
   background-color: #f0f6f6;
@@ -27,7 +32,7 @@ footer[id] {
 
 /* ─── HERO ──────────────────────────────────────────────── */
 main {
-  background-image: url(static/images/hero-bg.jpg);
+  background-image: url(heroimg.png);
   height: 100vh;
   min-height: 500px;
   background-attachment: fixed;
@@ -46,7 +51,7 @@ main {
   justify-content: space-between;
   align-items: center;
   padding: 0 100px;
-  background: transparent;
+  background: rgba(255, 255, 255, 0.397);
   transition: all 0.3s ease;
   z-index: 1000;
 }
@@ -119,7 +124,7 @@ main {
 }
 
 #navbar.scrolled .navitems::before {
-  background-color: #01ba89;
+  background-color: #2563eb;
 }
 
 nav img {
@@ -136,8 +141,9 @@ nav img {
 
 .herotext h1 {
   font-size: clamp(28px, 4vw, 48px);
-  font-family: "Anton", sans-serif;
-  color: black;
+  font-family: "Times New Roman", Times, serif;
+  /* font-family: "Anton", sans-serif; */
+  color: rgb(255, 255, 255);
   line-height: 1.2;
 }
 
@@ -167,8 +173,8 @@ nav img {
 .herotext button {
   height: 49px;
   padding: 14px 40px;
-  color: #01ba89;
-  background-color: rgba(255, 255, 255, 0.6);
+  color: #030303;
+  background-color: white;
   border: none;
   border-radius: 40px;
   cursor: pointer;
@@ -178,7 +184,7 @@ nav img {
 
 .herotext button:hover {
   color: white;
-  background-color: #01ba89;
+  background-color: #2563eb;
 }
 
 /* ─── WATCH VIDEO BUTTON ────────────────────────────────── */
@@ -193,12 +199,12 @@ nav img {
   width: 48px;
   height: 48px;
   border-radius: 50%;
-  border: 2px solid #01ba89;
+  border: 2px solid #2563eb;
   display: flex;
   align-items: center;
   justify-content: center;
   /* color: #fff; */
-  color: #01ba89;
+  color: #2563eb;
   font-size: 15px;
   transition: all 0.3s ease;
 }
@@ -209,7 +215,7 @@ nav img {
 } */
 
 .watch-video span {
-  color: #01ba89;
+  color: #2563eb;
   font-size: 16px;
   font-weight: 500;
 }
@@ -282,7 +288,7 @@ nav img {
 .testimonial h2,
 .faq h2 {
   font-size: clamp(22px, 3vw, 32px);
-  color: #01ba89;
+  color: #2563eb;
 }
 
 .services p,
@@ -303,7 +309,7 @@ nav img {
 .faq button {
   height: 49px;
   padding: 14px 30px;
-  color: #01ba89;
+  color: #2563eb;
   background-color: rgba(255, 255, 255, 0.575);
   border: none;
   border-radius: 40px;
@@ -320,7 +326,7 @@ nav img {
 .testimonial button:hover,
 .faq button:hover {
   color: white;
-  background-color: #01ba89;
+  background-color: #2563eb;
 }
 
 /* ─── SERVICE CARDS ─────────────────────────────────────── */
@@ -348,17 +354,17 @@ nav img {
 .box1,
 .box3 {
   background-color: white;
-  color: #01ba89;
+  color: #2563eb;
 }
 
 .box2 {
-  background-color: #01ba89;
+  background-color: #2563eb;
   color: white;
 }
 
 .box1:hover,
 .box3:hover {
-  background-color: #01ba89;
+  background-color: #2563eb;
   color: white;
 }
 
@@ -417,7 +423,7 @@ nav img {
 .progress9,
 .progress10 {
   height: 28px;
-  background-color: #01ba89;
+  background-color: #2563eb;
   border-radius: 30px;
   padding: 4px 14px;
   color: white;
@@ -499,12 +505,12 @@ nav img {
 }
 
 .why1:hover {
-  background-color: #01ba89;
+  background-color: #2563eb;
   color: #fff;
 }
 
 .why3 {
-  background-color: #01ba89;
+  background-color: #2563eb;
   color: #fff;
 }
 
@@ -603,7 +609,7 @@ nav img {
   top: -20px;
   left: 50%;
   transform: translateX(-50%);
-  background: #01ba89;
+  background: #2563eb;
   color: white;
   padding: 8px 28px;
   border-radius: 4px;
@@ -622,7 +628,7 @@ nav img {
   border: none;
   border-radius: 50px;
   background: #fff;
-  color: #01ba89;
+  color: #2563eb;
   font-size: 16px;
   cursor: pointer;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.07);
@@ -632,13 +638,13 @@ nav img {
 .card1 button:hover,
 .card2 button:hover,
 .card3 button:hover {
-  background: #01ba89;
+  background: #2563eb;
   color: white;
 }
 
 /* ─── DISCUSS CTA ───────────────────────────────────────── */
 .discuss {
-  background-color: #01ba89;
+  background-color: #2563eb;
   text-align: center;
   color: #ffffff;
   padding: 100px 100px;
@@ -658,7 +664,7 @@ nav img {
 .discuss button {
   height: 49px;
   padding: 14px 44px;
-  color: #01ba89;
+  color: #2563eb;
   background-color: white;
   border: none;
   border-radius: 40px;
@@ -671,7 +677,7 @@ nav img {
 
 .discuss button:hover {
   color: white;
-  background-color: #0d7a5a;
+  background-color: #1e40af;
 }
 
 /* ─── TESTIMONIALS ──────────────────────────────────────── */
@@ -729,7 +735,7 @@ p.testimonial {
   height: 12px;
 }
 .swiper-pagination-bullet-active {
-  background: #01ba89;
+  background: #2563eb;
 }
 
 .swiper-slide-active p.testimonial {
@@ -851,7 +857,7 @@ p.testimonial {
   flex-shrink: 0;
   width: 26px;
   height: 26px;
-  background: #01ba89;
+  background: #2563eb;
   border-radius: 50%;
   display: flex;
   justify-content: center;
@@ -867,7 +873,7 @@ p.testimonial {
 }
 
 .arrow {
-  color: #01ba89;
+  color: #2563eb;
   font-size: 14px;
   flex-shrink: 0;
   transition: 0.3s;
@@ -914,7 +920,7 @@ p.testimonial {
 
 .logo {
   font-size: clamp(24px, 3vw, 36px);
-  color: #00d4aa;
+  color: #1e40af;
   font-weight: 600;
   margin-bottom: 24px;
   display: block;
@@ -938,7 +944,7 @@ p.testimonial {
   display: block;
   width: 40px;
   height: 2px;
-  background: #01ba89;
+  background: #2563eb;
   margin-top: 8px;
 }
 
@@ -954,7 +960,7 @@ p.testimonial {
   transition: color 0.3s;
 }
 .social-icons a:hover {
-  color: #01ba89;
+  color: #2563eb;
 }
 
 .footer-links {
@@ -970,7 +976,7 @@ p.testimonial {
   transition: 0.3s;
 }
 .footer-links a:hover {
-  color: #01ba89;
+  color: #2563eb;
 }
 
 .newsletter-text {
@@ -1006,11 +1012,11 @@ p.testimonial {
   transition: background 0.3s;
 }
 .newsletter button:hover {
-  background: #01ba89;
+  background: #2563eb;
 }
 
 .contact-box {
-  background: #01ba89;
+  background: #2563eb;
   padding: 28px 22px;
   border-radius: 10px;
   font-style: normal;
@@ -1030,7 +1036,7 @@ p.testimonial {
 }
 
 .footer-bottom {
-  background: #01ba89;
+  background: #2563eb;
   padding: 18px 100px;
   display: flex;
   justify-content: space-between;
@@ -1140,7 +1146,7 @@ p.testimonial {
     font-size: 20px;
   }
   #navbar ul.open .navitems::before {
-    background-color: #01ba89;
+    background-color: #2563eb;
   }
 
   .herotext {
