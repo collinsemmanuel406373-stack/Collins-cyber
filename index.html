@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://kit.fontawesome.com/9fd7af98c4.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="style.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kolinx.tech</title>
+  </head>
+  <body>
+    <main>
+      <nav id="navbar">
+        <img src="static/images/koko.png" alt="Kolinx.tech Logo" />
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul id="navMenu">
+          <li class="navitems"><a href="#services">Services</a></li>
+          <li class="navitems"><a href="#about">About</a></li>
+          <li class="navitems"><a href="#pricing">Pricing</a></li>
+          <li class="navitems"><a href="#testimonials">Testimonials</a></li>
+          <li class="navitems"><a href="#team">Team</a></li>
+          <li class="navitems"><a href="#faq">FAQ</a></li>
+          <li class="navitems"><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="herotext">
+        <h1 data-aos="fade-up" data-aos-duration="3000">
+          Revolutionize Your Business With <br />
+          Advanced <span style="color: #01ba89">Software Solutions</span>
+        </h1>
+        <h5 data-aos="fade-up" data-aos-duration="3000">
+          Transform Your Online Presence With Cutting Edge Technology
+        </h5>
+        <h6 data-aos="fade-up" data-aos-duration="3000">
+          Introducing Our Multipurpose Website Template
+        </h6>
+        <div class="hero-actions" data-aos="fade-up" data-aos-duration="3000">
+          <button data-aos="fade-up">Get Started</button>
+          <div
+            class="watch-video"
+            id="ytTrigger"
+            data-video="9v1A-NYDnKo"
+            data-aos="fade-up"
+          >
+            <div class="play-circle">
+              <i class="fa-solid fa-play"></i>
+            </div>
+            <span>Watch Video</span>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- YouTube Modal (outside main, at body level) -->
+    <div class="yt-overlay" id="ytOverlay">
+      <div class="yt-modal">
+        <button id="ytClose">×</button>
+        <iframe
+          id="ytFrame"
+          src=""
+          allow="autoplay; encrypted-media"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section id="services">
+      <div class="services">
+        <div>
+          <h2>Our Services</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <button>View All Services</button>
+      </div>
+
+      <div class="search">
+        <div data-aos="fade-up" data-aos-duration="3000" class="box1">
+          <h1>Application Design</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Necessitatibus quaerat, vitae voluptate similique in dicta
+            consequuntur vel de.
+          </p>
+        </div>
+        <div data-aos="fade-up" data-aos-duration="3000" class="box2">
+          <h1>SEO Optimization</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Necessitatibus quaerat, vitae voluptate similique in dicta
+            consequuntur vel de.
+          </p>
+        </div>
+        <div data-aos="fade-up" data-aos-duration="3000" class="box3">
+          <h1>Cloud Server</h1>
+          <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+            Necessitatibus quaerat, vitae voluptate similique in dicta
+            consequuntur vel de.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / STORY -->
+    <section id="about">
+      <div class="story">
+        <div data-aos="fade-up" data-aos-duration="3000">
+          <h2>Our Story</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <button>Read Full Story</button>
+      </div>
+
+      <div data-aos="fade-left" data-aos-duration="3000" class="storyimage">
+        <img src="static/images/story.jpg" alt="Our story" />
+        <div data-aos="fade-right" data-aos-duration="3000" class="progress">
+          <div class="progress1"><p>Tdd</p></div>
+          <div class="progress2"><p>Python</p></div>
+          <div class="progress3"><p>C#</p></div>
+          <div class="progress4"><p>CSS3</p></div>
+          <div class="progress5"><p>Html5</p></div>
+          <div class="progress6"><p>React</p></div>
+          <div class="progress7"><p>Javascript</p></div>
+          <div class="progress8"><p>Node</p></div>
+          <div class="progress9"><p>AWS</p></div>
+          <div class="progress10"><p>SASS</p></div>
+        </div>
+      </div>
+
+      <!-- WHY CHOOSE US -->
+      <div data-aos="fade-up" data-aos-duration="3000" class="why">
+        <div>
+          <h2>Why Choose Us</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <button>Read More</button>
+      </div>
+
+      <div data-aos="fade-up" data-aos-duration="3000" class="whyobject">
+        <div class="whytext">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua.
+          </p>
+          <div class="why1">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+          <div class="why1">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+          <div class="why3">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+          <div class="why1">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+          <div class="why1">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+          <div class="why1">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+          <div class="why1">
+            ➡️ Lorem ipsum dolor sit amet consectetur adipisicing elit.
+          </div>
+        </div>
+        <div class="whyimage">
+          <img src="static/images/whyus.jpg" alt="Why choose us" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+      <div data-aos="fade-up" data-aos-duration="2900" class="pricing">
+        <div>
+          <h2>Pricing Plans</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <button>View All Plans</button>
+      </div>
+
+      <div class="pricing-section">
+        <div
+          data-aos="fade-up"
+          data-aos-duration="3000"
+          class="pricing-container"
+        >
+          <div class="card1">
+            <h3>Basic</h3>
+            <h1>FREE</h1>
+            <ul>
+              <li>✔ Unlimited Websites</li>
+              <li>✔ 1 User</li>
+              <li>✔ 1GB Space/website</li>
+              <li>✔ Continuous deployment</li>
+              <li class="not">✖ No priority support</li>
+            </ul>
+            <button>Signup</button>
+          </div>
+
+          <div class="card2">
+            <div class="badge">MOST POPULAR</div>
+            <h3>Standard</h3>
+            <h1>$10/month</h1>
+            <ul>
+              <li>✔ Unlimited Websites</li>
+              <li>✔ 5 Users</li>
+              <li>✔ Free SSL</li>
+              <li>✔ 512GB Space/website</li>
+              <li>✔ Continuous deployment</li>
+              <li>✔ Email Support</li>
+            </ul>
+            <button>Buy Now</button>
+          </div>
+
+          <div class="card3">
+            <h3>VIP</h3>
+            <h1>Custom Pricing</h1>
+            <ul>
+              <li>✔ Unlimited Websites</li>
+              <li>✔ Unlimited Users</li>
+              <li>✔ Unlimited Space/website</li>
+              <li>✔ Continuous deployment</li>
+              <li>✔ 24/7 Email support</li>
+            </ul>
+            <button>Contact Us</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="discuss">
+      <h1>Let's Discuss Your Projects</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+      <button>Contact Us</button>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials">
+      <div class="testimonial">
+        <div>
+          <h2>Testimonials</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <button>View All Testimonials</button>
+      </div>
+
+      <div class="testimonial-section">
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="static/images/testimonial-3.jpg" alt="Fizzi Brandon" />
+              <h3>Fizzi Brandon</h3>
+              <p class="role">Freelancer</p>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial">
+                Fugiat enim eram quae cillum dolore dolor amet nulla culpa
+                multos export minim fugiat.
+              </p>
+            </div>
+            <div class="swiper-slide">
+              <img src="static/images/testimonial-2.jpg" alt="John Smith" />
+              <h3>John Smith</h3>
+              <p class="role">Designer</p>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial">
+                Excellent service and fresh products. Highly recommended.
+              </p>
+            </div>
+            <div class="swiper-slide">
+              <img src="static/images/testimonial-1.jpg" alt="Sarah Wilson" />
+              <h3>Sarah Wilson</h3>
+              <p class="role">Customer</p>
+              <div class="stars">★★★★★</div>
+              <p class="testimonial">
+                Amazing experience and very affordable prices.
+              </p>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="team-section">
+      <div class="team-container">
+        <div class="team-card">
+          <img src="static/images/team-1.jpg" alt="Jhone Bi" />
+          <div class="socials">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+          <h3>Jhone Bi</h3>
+          <p>Application Manager</p>
+        </div>
+        <div class="team-card">
+          <img src="static/images/team-2.jpg" alt="Sani Awesome" />
+          <div class="socials">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+          <h3>Sani Awesome</h3>
+          <p>Social Media</p>
+        </div>
+        <div class="team-card">
+          <img src="static/images/team-3.jpg" alt="Andrio Willi" />
+          <div class="socials">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+          <h3>Andrio Willi</h3>
+          <p>Content Writer</p>
+        </div>
+        <div class="team-card">
+          <img src="static/images/team-4.jpg" alt="Afa Jonson" />
+          <div class="socials">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-linkedin"></i>
+            <i class="fa-brands fa-instagram"></i>
+          </div>
+          <h3>Afa Jonson</h3>
+          <p>Business Manager</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="faq">
+        <div>
+          <h2>Frequently Asked Questions</h2>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <button>View All FAQs</button>
+      </div>
+
+      <div class="faq-section">
+        <div class="faq-container">
+          <div class="faq-item active">
+            <div class="faq-question">
+              <div class="left">
+                <span class="icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+                <h3>What is web domain and hosting?</h3>
+              </div>
+              <i class="fa-solid fa-chevron-down arrow"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit
+                aut fugit, sed quia consequuntur magni dolores eos qui ratione
+                voluptatem sequi nesciunt.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="left">
+                <span class="icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+                <h3>Which server is best for websites — Linux or Windows?</h3>
+              </div>
+              <i class="fa-solid fa-chevron-down arrow"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Linux servers are generally preferred because they are secure,
+                reliable, and cost-effective.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="left">
+                <span class="icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+                <h3>Google Cloud or Amazon — which one is best and fastest?</h3>
+              </div>
+              <i class="fa-solid fa-chevron-down arrow"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Both are excellent cloud providers. The choice depends on your
+                project's requirements and budget.
+              </p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-question">
+              <div class="left">
+                <span class="icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+                <h3>Why is organic SEO important for all businesses?</h3>
+              </div>
+              <i class="fa-solid fa-chevron-down arrow"></i>
+            </div>
+            <div class="faq-answer">
+              <p>
+                Organic SEO helps businesses gain long-term visibility and
+                attract quality traffic from search engines.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer class="footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-col">
+          <span class="logo">Kolinx.tech</span>
+          <p class="footer-text">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+          <h3>Follow us</h3>
+          <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-google"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer-col">
+          <h3>Useful Links</h3>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-col">
+          <h3>Newsletter</h3>
+          <p class="newsletter-text">
+            Don't miss out — subscribe to our newsletter below.
+          </p>
+          <form class="newsletter" onsubmit="return false;">
+            <input type="email" placeholder="Email Address" />
+            <button type="submit">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+
+        <address class="contact-box">
+          <h3>Address:</h3>
+          <p>11 West Town<br />PBo 12345, United States</p>
+          <h3>Phone:</h3>
+          <p>+1 1234 56 789<br />+1 1234 56 780</p>
+          <h3>Email:</h3>
+          <p>info@kolinx.tech<br />hello@kolinx.tech</p>
+        </address>
+      </div>
+
+      <div class="footer-bottom">
+        <p>Kolinx.tech © 2024 — All rights reserved.</p>
+        <ul class="bottom-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Terms</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Policy</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({ once: true });
+    </script>
+  </body>
+</html>
